@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background-color: #e22222; /* vermelho paixão */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+.buttons {
+    position: relative;
+    width: 400px;
+    height: 45px;
+    margin: 0 auto;
+}
+
+button {
+    width: 120px;
+    height: 45px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+#sim {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: white;
+    color: #000000;
+}
+
+#nao {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    background-color: #fff;
+    color: #000000;
+}
